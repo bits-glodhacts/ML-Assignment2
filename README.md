@@ -72,59 +72,37 @@ A probabilistic classification algorithm based on Bayes' theorem and the assumpt
 ### 5.5 Random Forest Classifier (Ensemble)
 An ensemble learning algorithm that combines multiple decision trees to improve classification performance.
 
-## 6. Model Evaluation Metrics
+## 6. Model Evaluation Results
 
-Each model is evaluated using the following six metrics:
+All five classification models were evaluated on the same test dataset using six performance metrics.
 
-1. Accuracy
-2. AUC Score
-3. Precision
-4. Recall
-5. F1 Score
-6. Matthews Correlation Coefficient (MCC)
-
-### 6.1 Model Comparison Table
-
-The actual evaluation results will be updated after executing all five models.
-
-| ML Model | Accuracy | AUC | Precision | Recall | F1 | MCC |
-|---|---|---|---|---|---|---|
-| Logistic Regression | TBD | TBD | TBD | TBD | TBD | TBD |
-| Decision Tree | TBD | TBD | TBD | TBD | TBD | TBD |
-| KNN | TBD | TBD | TBD | TBD | TBD | TBD |
-| Naive Bayes | TBD | TBD | TBD | TBD | TBD | TBD |
-| Random Forest | TBD | TBD | TBD | TBD | TBD | TBD |
+| Model | Accuracy | AUC | Precision | Recall | F1 Score | MCC |
+|---|---:|---:|---:|---:|---:|---:|
+| Logistic Regression | 85.20% | 0.9081 | 73.04% | 60.53% | 66.20% | 0.5724 |
+| Decision Tree | 82.14% | 0.7587 | 62.42% | 63.78% | 63.10% | 0.5132 |
+| KNN | 83.89% | 0.8667 | 68.35% | 60.92% | 64.42% | 0.5420 |
+| Gaussian Naive Bayes | 59.90% | 0.8174 | 36.72% | 93.36% | 52.71% | 0.3736 |
+| Random Forest | 85.58% | 0.9050 | 72.89% | 63.31% | 67.77% | 0.5878 |
 
 ## 7. Performance Visualization
 
-The performance of all five classification models will be represented graphically.
+The following graph compares all five models across Accuracy, AUC, Precision, Recall, F1 Score and MCC.
 
-The following visualizations will be included:
+![Performance comparison of five classification models](model_comparison.png)
 
-- Accuracy comparison.
-- AUC comparison.
-- Precision comparison.
-- Recall comparison.
-- F1-score comparison.
-- MCC comparison.
-
-These visualizations will help compare the performance of different classification algorithms.
+The detailed numerical results are available in [model_comparison.csv](model_comparison.csv).
 
 ## 8. Observations on Model Performance
 
-The observations will be updated based on the actual experimental results.
-
-| ML Model | Observation |
-|---|---|
-| Logistic Regression | To be updated after evaluation. |
-| Decision Tree | To be updated after evaluation. |
-| KNN | To be updated after evaluation. |
-| Naive Bayes | To be updated after evaluation. |
-| Random Forest | To be updated after evaluation. |
+- **Logistic Regression:** Achieved the highest AUC (0.9081) and Precision (73.04%), indicating strong ranking performance and a relatively high proportion of correct positive predictions.
+- **Decision Tree:** Achieved 82.14% accuracy. Its AUC of 0.7587 was the lowest among the five models.
+- **KNN:** Achieved 83.89% accuracy and an AUC of 0.8667, providing a reasonable classification result.
+- **Gaussian Naive Bayes:** Achieved the highest Recall (93.36%) but had lower Precision (36.72%) and Accuracy (59.90%). It identified most positive cases but also produced more false-positive predictions.
+- **Random Forest:** Achieved the highest Accuracy (85.58%), F1 Score (67.77%) and MCC (0.5878), showing the strongest overall balance among the evaluated models.
 
 ### Overall Winner
 
-The best-performing model will be identified after comparing all six evaluation metrics.
+**Random Forest** is selected as the best overall model for this experiment because it achieved the highest Accuracy, F1 Score and MCC. However, Logistic Regression achieved slightly higher AUC and Precision. Therefore, the most suitable model can depend on the evaluation metric and application requirements.
 
 **Selected Model:** To be updated after experimentation.
 
@@ -189,15 +167,16 @@ Run the project files in the required order, starting with data preprocessing, f
 
 Compare the evaluation metrics and generated visualizations to identify the best-performing classification model.
 
+
 ## 12. Conclusion
 
-This project implements five machine learning classification algorithms using the Adult Census Income dataset.
+This assignment implemented and evaluated five classification algorithms using the Adult Census Income dataset from the UCI Machine Learning Repository.
 
-The models are evaluated using six performance metrics to understand their classification effectiveness.
+The dataset was cleaned and preprocessed using missing-value imputation, duplicate removal, categorical encoding and numerical feature scaling. An 80:20 stratified train-test split was used, with preprocessing transformations fitted only on the training data.
 
-The experimental results will be used to identify the most suitable classification algorithm for the selected dataset.
+The models were compared using Accuracy, AUC, Precision, Recall, F1 Score and Matthews Correlation Coefficient. Based on the experimental results, Random Forest provided the strongest overall performance, while Logistic Regression achieved the highest AUC and Precision.
 
----
+The experiment demonstrates that different classification algorithms perform differently depending on the evaluation metric.
 
 **Academic Programme:** M.Tech Artificial Intelligence and Machine Learning
 
